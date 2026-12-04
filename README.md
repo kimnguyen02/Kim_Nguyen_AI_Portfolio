@@ -23,7 +23,7 @@ Python has been one of the main tools throughout my AI studies. I have learned h
 - Debug errors and troubleshoot programming issues.
 
 - Use Google Colab and Visual Studio Code for development.
-##2. Machine Learning
+## Machine Learning
 I have developed an understanding of the fundamental concepts behind machine learning and how computers can learn patterns from data.
 
 Topics I have explored include:
@@ -41,15 +41,71 @@ Topics I have explored include:
 - Understanding metrics such as accuracy, precision, recall, and ROC-AUC.
 
 I have also practiced applying machine learning algorithms to datasets and interpreting their results.
-##3. Natural Language Processing (NLP)
+## Natural Language Processing (NLP)
 I have explored how computers process, understand, and generate human language.
 
 My learning includes:
 
 - Text preprocessing and cleaning.
+  
 - Tokenization and text representation.
+  
 - Understanding language models.
+  
 - Sentiment analysis.
+  
 - Working with transformer-based models.
+  
 - Exploring text generation and question-answering applications.
+  
 - Developing AI assistants that retrieve and generate relevant information.
+## Computer Vision
+I have learned the fundamentals of using AI to interpret and analyze visual information.
+
+Areas of exploration include:
+
+- Image processing using OpenCV.
+
+- Understanding object detection.
+
+- Working with YOLO models.
+
+- Image preprocessing and analysis.
+
+- Applying computer vision to practical problems.
+##5. AI Application Development
+Beyond learning individual AI concepts, I have explored how to combine different technologies to build functional AI applications.
+
+This includes:
+
+- Integrating AI models into applications.
+
+- Working with Flask and Streamlit.
+
+- Building user interfaces for AI applications.
+
+- Exploring retrieval-based question-answering systems.
+
+- Connecting application components and troubleshooting integration issues.
+
+- Understanding the limitations of AI-generated responses.
+#2. Projects and Practical Applications
+The following projects represent some of the concepts I have explored during my AI studies.
+
+## RoboGuide AI – Domain-Specific AI Assistant
+
+A domain-specific AI assistant developed as a group project for the SunFounder PiDog platform.
+
+What I learned:
+
+Building a question-answering system using curated knowledge sources.
+
+Organizing and preprocessing information for AI retrieval.
+
+Developing domain-specific retrieval workflows.
+
+Designing evaluation benchmarks to test answer quality.
+
+Implementing filtering and abstention to reduce unsupported answers.
+
+Understanding the importance of reliable information in AI assistants.
