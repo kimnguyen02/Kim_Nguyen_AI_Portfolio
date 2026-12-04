@@ -23,7 +23,7 @@ Python has been one of the main tools throughout my AI studies. I have learned h
 - Debug errors and troubleshoot programming issues.
 
 - Use Google Colab and Visual Studio Code for development.
-## Machine Learning
+### Machine Learning
 I have developed an understanding of the fundamental concepts behind machine learning and how computers can learn patterns from data.
 
 Topics I have explored include:
@@ -41,7 +41,7 @@ Topics I have explored include:
 - Understanding metrics such as accuracy, precision, recall, and ROC-AUC.
 
 I have also practiced applying machine learning algorithms to datasets and interpreting their results.
-## Natural Language Processing (NLP)
+### Natural Language Processing (NLP)
 I have explored how computers process, understand, and generate human language.
 
 My learning includes:
@@ -59,7 +59,7 @@ My learning includes:
 - Exploring text generation and question-answering applications.
   
 - Developing AI assistants that retrieve and generate relevant information.
-## Computer Vision
+### Computer Vision
 I have learned the fundamentals of using AI to interpret and analyze visual information.
 
 Areas of exploration include:
@@ -73,7 +73,7 @@ Areas of exploration include:
 - Image preprocessing and analysis.
 
 - Applying computer vision to practical problems.
-##5. AI Application Development
+### AI Application Development
 Beyond learning individual AI concepts, I have explored how to combine different technologies to build functional AI applications.
 
 This includes:
@@ -89,7 +89,7 @@ This includes:
 - Connecting application components and troubleshooting integration issues.
 
 - Understanding the limitations of AI-generated responses.
-# 2. Projects and Practical Applications
+## 2. Projects and Practical Applications
 The following projects represent some of the concepts I have explored during my AI studies.
 
 ## RoboGuide AI – Domain-Specific AI Assistant
@@ -155,7 +155,7 @@ What I learned:
 
 - Interpreting relationships between input variables and predicted outcomes.
 
-# 3. Tools and Technologies 
+## 3. Tools and Technologies 
 
 | Categories | Technologies |
 | --- | --- |
@@ -168,7 +168,7 @@ What I learned:
 | Web Development | Flask, Streamlit |
 | Development Environments | Google Colab | 
 
-# 4. What I Am Developing Next 
+## 4. What I Am Developing Next 
 My learning journey is ongoing. I am particularly interested in developing my ability to apply AI to real-world problems.
 
 My current learning goals include:
@@ -185,7 +185,7 @@ My current learning goals include:
 
 - Expanding my experience with computer vision and intelligent automation.
 
-# 5. My Learning Philosophy
+## 5. My Learning Philosophy
 
 I believe that learning artificial intelligence involves more than understanding algorithms or writing code. It also requires the ability to identify problems, work with data, evaluate results, troubleshoot errors, and understand the limitations of the solutions we build.
 
