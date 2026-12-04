@@ -158,7 +158,13 @@ What I learned:
 # 3. Tools and Technologies 
 
 
-| Column 1 | Column 2 | Column 3 |
+| Categories | Technologies | 
 | --- | --- | --- |
-| Row 1, Cell 1 | Row 1, Cell 2 | Row 1, Cell 3 |
-| Row 2, Cell 1 | Row 2, Cell 2 | Row 2, Cell 3 |
+| Programming | Python | 
+| Data Processing | NumPy, Pandas | 
+| Machine Learning | Scikit-learn | 
+| Deep Learning | PyTorch |
+| Natural Language Processing | Transformer, FLAN-T5 | 
+| Computer Vision | OpenCV, YOLO | 
+| Web Development | Flask, Streamlit | 
+| Development Environments | Google Colab | 
