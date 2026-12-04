@@ -12,14 +12,14 @@ Expected Graduation: May 2027
 ### Python Programming
 Python has been one of the main tools throughout my AI studies. I have learned how to:
 
-Work with variables, data types, functions, loops, and conditional statements.
+- Work with variables, data types, functions, loops, and conditional statements.
 
-Manipulate and process data using Python.
+- Manipulate and process data using Python.
 
-Work with libraries such as NumPy and Pandas.
+- Work with libraries such as NumPy and Pandas.
 
-Organize code into reusable functions and modules.
+- Organize code into reusable functions and modules.
 
-Debug errors and troubleshoot programming issues.
+- Debug errors and troubleshoot programming issues.
 
-Use Google Colab and Visual Studio Code for development.
+- Use Google Colab and Visual Studio Code for development.
