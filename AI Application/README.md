@@ -51,3 +51,5 @@ What I learned:
 - Recognizing the importance of reliable information.
 
 - Considering ethical issues and limitations of AI in healthcare.
+
+  [https://github.com/kimnguyen02/ITAI2372_Module3_AI_in_Healthcare]
