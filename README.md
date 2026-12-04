@@ -9,3 +9,17 @@ Education: Associate of Applied Science in Artificial Intelligence
 Institution: Houston Community College (HCC)
 Expected Graduation: May 2027
 ## 1. What I've learned
+### Python Programming
+Python has been one of the main tools throughout my AI studies. I have learned how to:
+
+Work with variables, data types, functions, loops, and conditional statements.
+
+Manipulate and process data using Python.
+
+Work with libraries such as NumPy and Pandas.
+
+Organize code into reusable functions and modules.
+
+Debug errors and troubleshoot programming issues.
+
+Use Google Colab and Visual Studio Code for development.
