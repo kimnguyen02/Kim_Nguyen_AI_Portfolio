@@ -34,6 +34,8 @@ What I learned:
 
 - Understanding practical applications of generative AI in retail.
 
+  [https://github.com/kimnguyen02/Module6_ITAI2372_AI_in_retail]
+
 ## 3. AI in Healthcare
 
 An AI application exploring how artificial intelligence can support healthcare-related information access and user interactions.
