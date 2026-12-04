@@ -14,9 +14,9 @@ Areas of exploration include:
 
 - Applying computer vision to practical problems.
 
-## Projects 
+## 2. Projects 
 
-###PlateVision
+### PlateVision
 
 A computer vision project exploring automated license plate detection using YOLO.
 
