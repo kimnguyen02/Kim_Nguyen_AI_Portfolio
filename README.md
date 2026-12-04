@@ -92,7 +92,7 @@ This includes:
 ## 2. Projects and Practical Applications
 The following projects represent some of the concepts I have explored during my AI studies.
 
-## RoboGuide AI – Domain-Specific AI Assistant
+### RoboGuide AI – Domain-Specific AI Assistant
 
 A domain-specific AI assistant developed as a group project for the SunFounder PiDog platform.
 
@@ -110,7 +110,7 @@ What I learned:
 
 - Understanding the importance of reliable information in AI assistants.
   
-## Computer Vision – PlateVision
+### Computer Vision – PlateVision
 
 A computer vision project exploring automated license plate detection using YOLO.
 
@@ -124,7 +124,7 @@ What I learned:
 
 Integrating computer vision components into a demonstration workflow.
 
-## AI in Retail – Text Generation Application
+### AI in Retail – Text Generation Application
 
 An AI application exploring the use of language models in a retail context.
 
@@ -139,7 +139,7 @@ What I learned:
 - Connecting model functionality with a web interface.
 
 - Exploring practical applications of generative AI.
-## Manufacturing Quality Analysis – Machine Learning
+### Manufacturing Quality Analysis – Machine Learning
 
 A machine learning project involving manufacturing quality-related data.
 
