@@ -193,4 +193,7 @@ Through my AAS program at HCC, I am learning to approach problems from both a te
 
 This repository reflects my progress, experiments, challenges, and continuous development as an aspiring AI professional.
 
+My email: [kimnguyen02.kn@gmail.com]
+My LinkedIn: [https://www.linkedin.com/in/kim-nguyen-999a8a330/]
+
 ## Thank you for visiting my learning portfolio!
