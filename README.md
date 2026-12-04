@@ -89,7 +89,7 @@ This includes:
 - Connecting application components and troubleshooting integration issues.
 
 - Understanding the limitations of AI-generated responses.
-#2. Projects and Practical Applications
+# 2. Projects and Practical Applications
 The following projects represent some of the concepts I have explored during my AI studies.
 
 ## RoboGuide AI – Domain-Specific AI Assistant
@@ -98,14 +98,67 @@ A domain-specific AI assistant developed as a group project for the SunFounder P
 
 What I learned:
 
-Building a question-answering system using curated knowledge sources.
+- Building a question-answering system using curated knowledge sources.
 
-Organizing and preprocessing information for AI retrieval.
+- Organizing and preprocessing information for AI retrieval.
 
-Developing domain-specific retrieval workflows.
+- Developing domain-specific retrieval workflows.
 
-Designing evaluation benchmarks to test answer quality.
+- Designing evaluation benchmarks to test answer quality.
 
-Implementing filtering and abstention to reduce unsupported answers.
+- Implementing filtering and abstention to reduce unsupported answers.
 
-Understanding the importance of reliable information in AI assistants.
+- Understanding the importance of reliable information in AI assistants.
+  
+## Computer Vision – PlateVision
+
+A computer vision project exploring automated license plate detection using YOLO.
+
+What I learned:
+
+- Working with trained YOLO model weights.
+
+- Loading and running object detection models.
+
+- Understanding object detection results.
+
+Integrating computer vision components into a demonstration workflow.
+
+## AI in Retail – Text Generation Application
+
+An AI application exploring the use of language models in a retail context.
+
+What I learned:
+
+- Working with transformer-based language models.
+
+- Using FLAN-T5 for text generation.
+
+- Integrating AI models into a Flask application.
+
+- Connecting model functionality with a web interface.
+
+- Exploring practical applications of generative AI.
+## Manufacturing Quality Analysis – Machine Learning
+
+A machine learning project involving manufacturing quality-related data.
+
+What I learned:
+
+- Working with structured datasets.
+
+- Performing data preprocessing and feature engineering.
+
+- Training classification models.
+
+- Evaluating model performance using ROC-AUC.
+
+- Interpreting relationships between input variables and predicted outcomes.
+
+# 3. Tools and Technologies 
+
+
+| Column 1 | Column 2 | Column 3 |
+| --- | --- | --- |
+| Row 1, Cell 1 | Row 1, Cell 2 | Row 1, Cell 3 |
+| Row 2, Cell 1 | Row 2, Cell 2 | Row 2, Cell 3 |
