@@ -1,5 +1,5 @@
 # Artificial Intelligence – Learning Portfolio
-## Welcome to my AI learning portfolio!
+### Welcome to my AI learning portfolio!
 
 This repository documents my learning journey while pursuing an Associate of Applied Science (AAS) in Artificial Intelligence at Houston Community College (HCC).
 
