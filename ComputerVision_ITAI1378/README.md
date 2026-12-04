@@ -1,5 +1,5 @@
 # Computer Vision 
-
+## 1. What I've learned
 I have learned the fundamentals of using AI to interpret and analyze visual information.
 
 Areas of exploration include:
@@ -13,3 +13,19 @@ Areas of exploration include:
 - Image preprocessing and analysis.
 
 - Applying computer vision to practical problems.
+
+## Projects 
+
+###PlateVision
+
+A computer vision project exploring automated license plate detection using YOLO.
+
+What I learned:
+
+- Working with trained YOLO model weights.
+
+- Loading and running object detection models.
+
+- Understanding object detection results.
+
+- Integrating computer vision components into a demonstration workflow.
