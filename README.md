@@ -193,4 +193,4 @@ Through my AAS program at HCC, I am learning to approach problems from both a te
 
 This repository reflects my progress, experiments, challenges, and continuous development as an aspiring AI professional.
 
-# Thank you for visiting my learning portfolio!
+## Thank you for visiting my learning portfolio!
