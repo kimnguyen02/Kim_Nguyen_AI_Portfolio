@@ -16,7 +16,7 @@ Areas of exploration include:
 
 ## 2. Projects 
 
-### PlateVision [https://github.com/malekoman14-ship-it/PlateVision-Final-Build] 
+### PlateVision 
 
 A computer vision project exploring automated license plate detection using YOLO.
 
@@ -29,3 +29,5 @@ What I learned:
 - Understanding object detection results.
 
 - Integrating computer vision components into a demonstration workflow.
+
+[https://github.com/malekoman14-ship-it/PlateVision-Final-Build] 
