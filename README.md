@@ -8,3 +8,4 @@ Throughout this program, I have been developing foundational knowledge and pract
 Education: Associate of Applied Science in Artificial Intelligence
 Institution: Houston Community College (HCC)
 Expected Graduation: May 2027
+## 1. What I've learned
