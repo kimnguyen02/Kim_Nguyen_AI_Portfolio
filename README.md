@@ -167,3 +167,30 @@ What I learned:
 | Computer Vision | OpenCV, YOLO |
 | Web Development | Flask, Streamlit |
 | Development Environments | Google Colab | 
+
+# 4. What I Am Developing Next 
+My learning journey is ongoing. I am particularly interested in developing my ability to apply AI to real-world problems.
+
+My current learning goals include:
+
+- Improving my understanding of machine learning algorithms.
+
+- Exploring generative AI and large language models.
+
+- Building more reliable AI-powered applications.
+
+- Developing stronger data analysis and model evaluation skills.
+
+- Learning how to integrate AI into practical industry applications.
+
+- Expanding my experience with computer vision and intelligent automation.
+
+# 5. My Learning Philosophy
+
+I believe that learning artificial intelligence involves more than understanding algorithms or writing code. It also requires the ability to identify problems, work with data, evaluate results, troubleshoot errors, and understand the limitations of the solutions we build.
+
+Through my AAS program at HCC, I am learning to approach problems from both a technical and practical perspective.
+
+This repository reflects my progress, experiments, challenges, and continuous development as an aspiring AI professional.
+
+# Thank you for visiting my learning portfolio!
