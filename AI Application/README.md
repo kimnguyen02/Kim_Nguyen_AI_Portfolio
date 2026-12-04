@@ -16,6 +16,8 @@ What I learned:
 
 - Exploring how AI can extract insights from financial news.
 
+  [https://github.com/kimnguyen02/Module4_ITAI2372]
+
 ## 2. AI in Retail
 
 An AI application exploring how artificial intelligence and language models can support retail-related tasks and improve user interactions.
