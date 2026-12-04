@@ -32,3 +32,19 @@ Data Visualization
 
 ## 2. Projects
 ### RoboGuide
+
+A domain-specific AI assistant developed as a group project for the SunFounder PiDog platform.
+
+What I learned:
+
+- Building a question-answering system using curated knowledge sources.
+
+- Organizing and preprocessing information for AI retrieval.
+
+- Developing domain-specific retrieval workflows.
+
+- Designing evaluation benchmarks to test answer quality.
+
+- Implementing filtering and abstention to reduce unsupported answers.
+
+- Understanding the importance of reliable information in AI assistants.
